@@ -1,33 +1,77 @@
-# MARK-TOP Anchor landing probe
+<a id="rb.firstroot"></a>
+# MARK-TOP Anchor landing probe own-line addendum
 
-A throwaway page that tests where a link to an anchor lands.
-Each target stands about two screens from its neighbours and carries a unique MARK token.
+A throwaway page that tests where a link lands when its anchor stands alone on a line. Each target stands about two screens from its neighbours and carries a unique MARK token.
+
+MARK-F00 lead filler F00.
+
+Filler F00 line 1.
+
+Filler F00 line 2.
+
+Filler F00 line 3.
+
+Filler F00 line 4.
+
+Filler F00 line 5.
+
+Filler F00 line 6.
+
+Filler F00 line 7.
+
+Filler F00 line 8.
+
+Filler F00 line 9.
+
+Filler F00 line 10.
+
+Filler F00 line 11.
+
+Filler F00 line 12.
+
+Filler F00 line 13.
+
+Filler F00 line 14.
+
+Filler F00 line 15.
+
+Filler F00 line 16.
+
+Filler F00 line 17.
+
+Filler F00 line 18.
+
+Filler F00 line 19.
+
+Filler F00 line 20.
 
 ## MARK-LL Link list
 
-- [LINK-A1](#CellCapHead)
-- [LINK-A2](#CellCapPara)
-- [LINK-A3](#CellCapList)
-- [LINK-B1](#celllowhead)
-- [LINK-B2](#celllowpara)
-- [LINK-B3](#celllowlist)
-- [LINK-C1](#rb.cellprehead)
-- [LINK-C2](#rb.cellprepara)
-- [LINK-C3](#rb.cellprelist)
-- [LINK-D1](#hside-d1-equal-heading)
-- [LINK-D2](#hside-d2-equal-heading)
-- [LINK-D3](#hside-d3-equal-heading)
-- [LINK-P1](#hside-p1-pair-heading)
-- [LINK-P2](#hside-p2-pair-heading)
-- [LINK-P3](#hside-p3-pair-heading)
-- [LINK-P4](#hside-p4-pair-heading)
-- [LINK-P5](#hside-p5-pair-heading)
-- [LINK-P6](#hside-p6-pair-heading)
+- [LINK-F](#rb.firstroot)
+- [LINK-T1](#rb.tighth1)
+- [LINK-T2](#rb.tighth2)
+- [LINK-T3](#rb.tighth3)
+- [LINK-T4](#rb.tighth4)
+- [LINK-W1](#rb.spacedh1)
+- [LINK-W2](#rb.spacedh2)
+- [LINK-W3](#rb.spacedh3)
+- [LINK-W4](#rb.spacedh4)
+- [LINK-I1](#rb.insideh1)
+- [LINK-I2](#rb.insideh2)
+- [LINK-I3](#rb.insideh3)
+- [LINK-I4](#rb.insideh4)
+- [LINK-N1](#mark-n1-plain-heading-with-no-anchor-at-depth-1)
+- [LINK-N2](#mark-n2-plain-heading-with-no-anchor-at-depth-2)
+- [LINK-N3](#mark-n3-plain-heading-with-no-anchor-at-depth-3)
+- [LINK-N4](#mark-n4-plain-heading-with-no-anchor-at-depth-4)
+- [LINK-PO](#rb.termopened)
+- [LINK-PT](#rb.termtight)
+- [LINK-PW](#rb.termspaced)
+- [LINK-LO](#rb.itemopened)
+- [LINK-LT](#rb.itemtight)
+- [LINK-LW](#rb.itemspaced)
 - [LINK-K1](#mark-k1-plain-control-heading)
 - [LINK-K2](#mark-k2-standing-nowhere)
-- [LINK-S1](#rb-cellsuphyphen)
-- [LINK-S2](#rb_cellsupunder)
-- [LINK-S3](#rb:cellsupcolon)
 
 MARK-F01 filler block F01.
 
@@ -121,7 +165,8 @@ Filler F01 line 44.
 
 Filler F01 line 45.
 
-## <a id="CellCapHead"></a>MARK-A1 capitals in heading
+<a id="rb.tighth1"></a>
+# MARK-T1 own-line anchor tight at depth 1
 
 MARK-F02 filler block F02.
 
@@ -215,7 +260,8 @@ Filler F02 line 44.
 
 Filler F02 line 45.
 
-<a id="CellCapPara"></a>MARK-A2 capitals in paragraph This paragraph is the target.
+<a id="rb.tighth2"></a>
+## MARK-T2 own-line anchor tight at depth 2
 
 MARK-F03 filler block F03.
 
@@ -309,7 +355,8 @@ Filler F03 line 44.
 
 Filler F03 line 45.
 
-- <a id="CellCapList"></a>**MARK-A3 capitals in list item** - this list item is the target.
+<a id="rb.tighth3"></a>
+### MARK-T3 own-line anchor tight at depth 3
 
 MARK-F04 filler block F04.
 
@@ -403,7 +450,8 @@ Filler F04 line 44.
 
 Filler F04 line 45.
 
-## <a id="celllowhead"></a>MARK-B1 lowercase in heading
+<a id="rb.tighth4"></a>
+#### MARK-T4 own-line anchor tight at depth 4
 
 MARK-F05 filler block F05.
 
@@ -497,7 +545,9 @@ Filler F05 line 44.
 
 Filler F05 line 45.
 
-<a id="celllowpara"></a>MARK-B2 lowercase in paragraph This paragraph is the target.
+<a id="rb.spacedh1"></a>
+
+# MARK-W1 own-line anchor spaced at depth 1
 
 MARK-F06 filler block F06.
 
@@ -591,7 +641,9 @@ Filler F06 line 44.
 
 Filler F06 line 45.
 
-- <a id="celllowlist"></a>**MARK-B3 lowercase in list item** - this list item is the target.
+<a id="rb.spacedh2"></a>
+
+## MARK-W2 own-line anchor spaced at depth 2
 
 MARK-F07 filler block F07.
 
@@ -685,7 +737,9 @@ Filler F07 line 44.
 
 Filler F07 line 45.
 
-## <a id="rb.cellprehead"></a>MARK-C1 lowercase under prefix rb. in heading
+<a id="rb.spacedh3"></a>
+
+### MARK-W3 own-line anchor spaced at depth 3
 
 MARK-F08 filler block F08.
 
@@ -779,7 +833,9 @@ Filler F08 line 44.
 
 Filler F08 line 45.
 
-<a id="rb.cellprepara"></a>MARK-C2 lowercase under prefix rb. in paragraph This paragraph is the target.
+<a id="rb.spacedh4"></a>
+
+#### MARK-W4 own-line anchor spaced at depth 4
 
 MARK-F09 filler block F09.
 
@@ -873,7 +929,7 @@ Filler F09 line 44.
 
 Filler F09 line 45.
 
-- <a id="rb.cellprelist"></a>**MARK-C3 lowercase under prefix rb. in list item** - this list item is the target.
+# <a id="rb.insideh1"></a>MARK-I1 anchor inside the heading at depth 1
 
 MARK-F10 filler block F10.
 
@@ -967,7 +1023,7 @@ Filler F10 line 44.
 
 Filler F10 line 45.
 
-## <a id="hside-d1-equal-heading"></a>MARK-D1 id equal to a heading link, in heading
+## <a id="rb.insideh2"></a>MARK-I2 anchor inside the heading at depth 2
 
 MARK-F11 filler block F11.
 
@@ -1061,7 +1117,7 @@ Filler F11 line 44.
 
 Filler F11 line 45.
 
-<a id="hside-d2-equal-heading"></a>MARK-D2 id equal to a heading link, in paragraph This paragraph is the target.
+### <a id="rb.insideh3"></a>MARK-I3 anchor inside the heading at depth 3
 
 MARK-F12 filler block F12.
 
@@ -1155,7 +1211,7 @@ Filler F12 line 44.
 
 Filler F12 line 45.
 
-- <a id="hside-d3-equal-heading"></a>**MARK-D3 id equal to a heading link, in list item** - this list item is the target.
+#### <a id="rb.insideh4"></a>MARK-I4 anchor inside the heading at depth 4
 
 MARK-F13 filler block F13.
 
@@ -1249,7 +1305,7 @@ Filler F13 line 44.
 
 Filler F13 line 45.
 
-## <a id="hside-p1-pair-heading"></a>ASIDE-P1 pair anchor in heading
+# MARK-N1 plain heading with no anchor at depth 1
 
 MARK-F14 filler block F14.
 
@@ -1343,7 +1399,7 @@ Filler F14 line 44.
 
 Filler F14 line 45.
 
-## HSIDE-P1 pair heading
+## MARK-N2 plain heading with no anchor at depth 2
 
 MARK-F15 filler block F15.
 
@@ -1437,7 +1493,7 @@ Filler F15 line 44.
 
 Filler F15 line 45.
 
-## HSIDE-P2 pair heading
+### MARK-N3 plain heading with no anchor at depth 3
 
 MARK-F16 filler block F16.
 
@@ -1531,7 +1587,7 @@ Filler F16 line 44.
 
 Filler F16 line 45.
 
-## <a id="hside-p2-pair-heading"></a>ASIDE-P2 pair anchor in heading
+#### MARK-N4 plain heading with no anchor at depth 4
 
 MARK-F17 filler block F17.
 
@@ -1625,7 +1681,9 @@ Filler F17 line 44.
 
 Filler F17 line 45.
 
-<a id="hside-p3-pair-heading"></a>ASIDE-P3 pair anchor in paragraph This paragraph is the target.
+<a id="rb.termopened"></a>**MARK-PO glossary term opened by its anchor**
+
+The definition paragraph that follows the term, as in the README glossary.
 
 MARK-F18 filler block F18.
 
@@ -1719,7 +1777,10 @@ Filler F18 line 44.
 
 Filler F18 line 45.
 
-## HSIDE-P3 pair heading
+<a id="rb.termtight"></a>
+**MARK-PT glossary term under an own-line anchor tight**
+
+The definition paragraph that follows the term, as in the README glossary.
 
 MARK-F19 filler block F19.
 
@@ -1813,7 +1874,11 @@ Filler F19 line 44.
 
 Filler F19 line 45.
 
-## HSIDE-P4 pair heading
+<a id="rb.termspaced"></a>
+
+**MARK-PW glossary term under an own-line anchor spaced**
+
+The definition paragraph that follows the term, as in the README glossary.
 
 MARK-F20 filler block F20.
 
@@ -1907,7 +1972,9 @@ Filler F20 line 44.
 
 Filler F20 line 45.
 
-<a id="hside-p4-pair-heading"></a>ASIDE-P4 pair anchor in paragraph This paragraph is the target.
+**MARK-PN glossary term with no anchor**
+
+The definition paragraph that follows the term, as in the README glossary.
 
 MARK-F21 filler block F21.
 
@@ -2001,7 +2068,9 @@ Filler F21 line 44.
 
 Filler F21 line 45.
 
-- <a id="hside-p5-pair-heading"></a>**ASIDE-P5 pair anchor in list item** - this list item is the target.
+- MARK-LOA item before the target
+- <a id="rb.itemopened"></a>**MARK-LO list item opened by its anchor** - this list item is the target.
+- MARK-LOC item after the target
 
 MARK-F22 filler block F22.
 
@@ -2095,7 +2164,10 @@ Filler F22 line 44.
 
 Filler F22 line 45.
 
-## HSIDE-P5 pair heading
+- MARK-LTA item before the target
+<a id="rb.itemtight"></a>
+- **MARK-LT list item under an own-line anchor tight** - this list item is the target.
+- MARK-LTC item after the target
 
 MARK-F23 filler block F23.
 
@@ -2189,7 +2261,12 @@ Filler F23 line 44.
 
 Filler F23 line 45.
 
-## HSIDE-P6 pair heading
+- MARK-LWA item before the target
+
+<a id="rb.itemspaced"></a>
+
+- **MARK-LW list item under an own-line anchor spaced** - this list item is the target.
+- MARK-LWC item after the target
 
 MARK-F24 filler block F24.
 
@@ -2283,7 +2360,9 @@ Filler F24 line 44.
 
 Filler F24 line 45.
 
-- <a id="hside-p6-pair-heading"></a>**ASIDE-P6 pair anchor in list item** - this list item is the target.
+- MARK-LNA item before the target
+- **MARK-LN list item with no anchor** - this list item is the target.
+- MARK-LNC item after the target
 
 MARK-F25 filler block F25.
 
@@ -2379,7 +2458,7 @@ Filler F25 line 45.
 
 ## MARK-K1 plain control heading
 
-MARK-F26 filler block F26.
+MARK-F26 closing filler F26.
 
 Filler F26 line 1.
 
@@ -2471,658 +2550,94 @@ Filler F26 line 44.
 
 Filler F26 line 45.
 
-## <a id="rb-cellsuphyphen"></a>MARK-S1 supplementary prefix in heading
+Filler F26 line 46.
 
-MARK-F27 filler block F27.
+Filler F26 line 47.
 
-Filler F27 line 1.
+Filler F26 line 48.
 
-Filler F27 line 2.
+Filler F26 line 49.
 
-Filler F27 line 3.
+Filler F26 line 50.
 
-Filler F27 line 4.
+Filler F26 line 51.
 
-Filler F27 line 5.
+Filler F26 line 52.
 
-Filler F27 line 6.
+Filler F26 line 53.
 
-Filler F27 line 7.
+Filler F26 line 54.
 
-Filler F27 line 8.
+Filler F26 line 55.
 
-Filler F27 line 9.
+Filler F26 line 56.
 
-Filler F27 line 10.
+Filler F26 line 57.
 
-Filler F27 line 11.
+Filler F26 line 58.
 
-Filler F27 line 12.
+Filler F26 line 59.
 
-Filler F27 line 13.
+Filler F26 line 60.
 
-Filler F27 line 14.
+Filler F26 line 61.
 
-Filler F27 line 15.
+Filler F26 line 62.
 
-Filler F27 line 16.
+Filler F26 line 63.
 
-Filler F27 line 17.
+Filler F26 line 64.
 
-Filler F27 line 18.
+Filler F26 line 65.
 
-Filler F27 line 19.
+Filler F26 line 66.
 
-Filler F27 line 20.
+Filler F26 line 67.
 
-Filler F27 line 21.
+Filler F26 line 68.
 
-Filler F27 line 22.
+Filler F26 line 69.
 
-Filler F27 line 23.
+Filler F26 line 70.
 
-Filler F27 line 24.
+Filler F26 line 71.
 
-Filler F27 line 25.
+Filler F26 line 72.
 
-Filler F27 line 26.
+Filler F26 line 73.
 
-Filler F27 line 27.
+Filler F26 line 74.
 
-Filler F27 line 28.
+Filler F26 line 75.
 
-Filler F27 line 29.
+Filler F26 line 76.
 
-Filler F27 line 30.
+Filler F26 line 77.
 
-Filler F27 line 31.
+Filler F26 line 78.
 
-Filler F27 line 32.
+Filler F26 line 79.
 
-Filler F27 line 33.
+Filler F26 line 80.
 
-Filler F27 line 34.
+Filler F26 line 81.
 
-Filler F27 line 35.
+Filler F26 line 82.
 
-Filler F27 line 36.
+Filler F26 line 83.
 
-Filler F27 line 37.
+Filler F26 line 84.
 
-Filler F27 line 38.
+Filler F26 line 85.
 
-Filler F27 line 39.
+Filler F26 line 86.
 
-Filler F27 line 40.
+Filler F26 line 87.
 
-Filler F27 line 41.
+Filler F26 line 88.
 
-Filler F27 line 42.
+Filler F26 line 89.
 
-Filler F27 line 43.
-
-Filler F27 line 44.
-
-Filler F27 line 45.
-
-## <a id="rb_cellsupunder"></a>MARK-S2 supplementary prefix in heading
-
-MARK-F28 filler block F28.
-
-Filler F28 line 1.
-
-Filler F28 line 2.
-
-Filler F28 line 3.
-
-Filler F28 line 4.
-
-Filler F28 line 5.
-
-Filler F28 line 6.
-
-Filler F28 line 7.
-
-Filler F28 line 8.
-
-Filler F28 line 9.
-
-Filler F28 line 10.
-
-Filler F28 line 11.
-
-Filler F28 line 12.
-
-Filler F28 line 13.
-
-Filler F28 line 14.
-
-Filler F28 line 15.
-
-Filler F28 line 16.
-
-Filler F28 line 17.
-
-Filler F28 line 18.
-
-Filler F28 line 19.
-
-Filler F28 line 20.
-
-Filler F28 line 21.
-
-Filler F28 line 22.
-
-Filler F28 line 23.
-
-Filler F28 line 24.
-
-Filler F28 line 25.
-
-Filler F28 line 26.
-
-Filler F28 line 27.
-
-Filler F28 line 28.
-
-Filler F28 line 29.
-
-Filler F28 line 30.
-
-Filler F28 line 31.
-
-Filler F28 line 32.
-
-Filler F28 line 33.
-
-Filler F28 line 34.
-
-Filler F28 line 35.
-
-Filler F28 line 36.
-
-Filler F28 line 37.
-
-Filler F28 line 38.
-
-Filler F28 line 39.
-
-Filler F28 line 40.
-
-Filler F28 line 41.
-
-Filler F28 line 42.
-
-Filler F28 line 43.
-
-Filler F28 line 44.
-
-Filler F28 line 45.
-
-## <a id="rb:cellsupcolon"></a>MARK-S3 supplementary prefix in heading
-
-MARK-F29 filler block F29.
-
-Filler F29 line 1.
-
-Filler F29 line 2.
-
-Filler F29 line 3.
-
-Filler F29 line 4.
-
-Filler F29 line 5.
-
-Filler F29 line 6.
-
-Filler F29 line 7.
-
-Filler F29 line 8.
-
-Filler F29 line 9.
-
-Filler F29 line 10.
-
-Filler F29 line 11.
-
-Filler F29 line 12.
-
-Filler F29 line 13.
-
-Filler F29 line 14.
-
-Filler F29 line 15.
-
-Filler F29 line 16.
-
-Filler F29 line 17.
-
-Filler F29 line 18.
-
-Filler F29 line 19.
-
-Filler F29 line 20.
-
-Filler F29 line 21.
-
-Filler F29 line 22.
-
-Filler F29 line 23.
-
-Filler F29 line 24.
-
-Filler F29 line 25.
-
-Filler F29 line 26.
-
-Filler F29 line 27.
-
-Filler F29 line 28.
-
-Filler F29 line 29.
-
-Filler F29 line 30.
-
-Filler F29 line 31.
-
-Filler F29 line 32.
-
-Filler F29 line 33.
-
-Filler F29 line 34.
-
-Filler F29 line 35.
-
-Filler F29 line 36.
-
-Filler F29 line 37.
-
-Filler F29 line 38.
-
-Filler F29 line 39.
-
-Filler F29 line 40.
-
-Filler F29 line 41.
-
-Filler F29 line 42.
-
-Filler F29 line 43.
-
-Filler F29 line 44.
-
-Filler F29 line 45.
-
-## HSIDE-D1 equal heading
-
-MARK-F30 filler block F30.
-
-Filler F30 line 1.
-
-Filler F30 line 2.
-
-Filler F30 line 3.
-
-Filler F30 line 4.
-
-Filler F30 line 5.
-
-Filler F30 line 6.
-
-Filler F30 line 7.
-
-Filler F30 line 8.
-
-Filler F30 line 9.
-
-Filler F30 line 10.
-
-Filler F30 line 11.
-
-Filler F30 line 12.
-
-Filler F30 line 13.
-
-Filler F30 line 14.
-
-Filler F30 line 15.
-
-Filler F30 line 16.
-
-Filler F30 line 17.
-
-Filler F30 line 18.
-
-Filler F30 line 19.
-
-Filler F30 line 20.
-
-Filler F30 line 21.
-
-Filler F30 line 22.
-
-Filler F30 line 23.
-
-Filler F30 line 24.
-
-Filler F30 line 25.
-
-Filler F30 line 26.
-
-Filler F30 line 27.
-
-Filler F30 line 28.
-
-Filler F30 line 29.
-
-Filler F30 line 30.
-
-Filler F30 line 31.
-
-Filler F30 line 32.
-
-Filler F30 line 33.
-
-Filler F30 line 34.
-
-Filler F30 line 35.
-
-Filler F30 line 36.
-
-Filler F30 line 37.
-
-Filler F30 line 38.
-
-Filler F30 line 39.
-
-Filler F30 line 40.
-
-Filler F30 line 41.
-
-Filler F30 line 42.
-
-Filler F30 line 43.
-
-Filler F30 line 44.
-
-Filler F30 line 45.
-
-## HSIDE-D2 equal heading
-
-MARK-F31 filler block F31.
-
-Filler F31 line 1.
-
-Filler F31 line 2.
-
-Filler F31 line 3.
-
-Filler F31 line 4.
-
-Filler F31 line 5.
-
-Filler F31 line 6.
-
-Filler F31 line 7.
-
-Filler F31 line 8.
-
-Filler F31 line 9.
-
-Filler F31 line 10.
-
-Filler F31 line 11.
-
-Filler F31 line 12.
-
-Filler F31 line 13.
-
-Filler F31 line 14.
-
-Filler F31 line 15.
-
-Filler F31 line 16.
-
-Filler F31 line 17.
-
-Filler F31 line 18.
-
-Filler F31 line 19.
-
-Filler F31 line 20.
-
-Filler F31 line 21.
-
-Filler F31 line 22.
-
-Filler F31 line 23.
-
-Filler F31 line 24.
-
-Filler F31 line 25.
-
-Filler F31 line 26.
-
-Filler F31 line 27.
-
-Filler F31 line 28.
-
-Filler F31 line 29.
-
-Filler F31 line 30.
-
-Filler F31 line 31.
-
-Filler F31 line 32.
-
-Filler F31 line 33.
-
-Filler F31 line 34.
-
-Filler F31 line 35.
-
-Filler F31 line 36.
-
-Filler F31 line 37.
-
-Filler F31 line 38.
-
-Filler F31 line 39.
-
-Filler F31 line 40.
-
-Filler F31 line 41.
-
-Filler F31 line 42.
-
-Filler F31 line 43.
-
-Filler F31 line 44.
-
-Filler F31 line 45.
-
-## HSIDE-D3 equal heading
-
-MARK-F32 closing filler block.
-
-Filler F32 line 1.
-
-Filler F32 line 2.
-
-Filler F32 line 3.
-
-Filler F32 line 4.
-
-Filler F32 line 5.
-
-Filler F32 line 6.
-
-Filler F32 line 7.
-
-Filler F32 line 8.
-
-Filler F32 line 9.
-
-Filler F32 line 10.
-
-Filler F32 line 11.
-
-Filler F32 line 12.
-
-Filler F32 line 13.
-
-Filler F32 line 14.
-
-Filler F32 line 15.
-
-Filler F32 line 16.
-
-Filler F32 line 17.
-
-Filler F32 line 18.
-
-Filler F32 line 19.
-
-Filler F32 line 20.
-
-Filler F32 line 21.
-
-Filler F32 line 22.
-
-Filler F32 line 23.
-
-Filler F32 line 24.
-
-Filler F32 line 25.
-
-Filler F32 line 26.
-
-Filler F32 line 27.
-
-Filler F32 line 28.
-
-Filler F32 line 29.
-
-Filler F32 line 30.
-
-Filler F32 line 31.
-
-Filler F32 line 32.
-
-Filler F32 line 33.
-
-Filler F32 line 34.
-
-Filler F32 line 35.
-
-Filler F32 line 36.
-
-Filler F32 line 37.
-
-Filler F32 line 38.
-
-Filler F32 line 39.
-
-Filler F32 line 40.
-
-Filler F32 line 41.
-
-Filler F32 line 42.
-
-Filler F32 line 43.
-
-Filler F32 line 44.
-
-Filler F32 line 45.
-
-Filler F32 line 46.
-
-Filler F32 line 47.
-
-Filler F32 line 48.
-
-Filler F32 line 49.
-
-Filler F32 line 50.
-
-Filler F32 line 51.
-
-Filler F32 line 52.
-
-Filler F32 line 53.
-
-Filler F32 line 54.
-
-Filler F32 line 55.
-
-Filler F32 line 56.
-
-Filler F32 line 57.
-
-Filler F32 line 58.
-
-Filler F32 line 59.
-
-Filler F32 line 60.
-
-Filler F32 line 61.
-
-Filler F32 line 62.
-
-Filler F32 line 63.
-
-Filler F32 line 64.
-
-Filler F32 line 65.
-
-Filler F32 line 66.
-
-Filler F32 line 67.
-
-Filler F32 line 68.
-
-Filler F32 line 69.
-
-Filler F32 line 70.
-
-Filler F32 line 71.
-
-Filler F32 line 72.
-
-Filler F32 line 73.
-
-Filler F32 line 74.
-
-Filler F32 line 75.
-
-Filler F32 line 76.
-
-Filler F32 line 77.
-
-Filler F32 line 78.
-
-Filler F32 line 79.
-
-Filler F32 line 80.
-
-Filler F32 line 81.
-
-Filler F32 line 82.
-
-Filler F32 line 83.
-
-Filler F32 line 84.
-
-Filler F32 line 85.
-
-Filler F32 line 86.
-
-Filler F32 line 87.
-
-Filler F32 line 88.
-
-Filler F32 line 89.
-
-Filler F32 line 90.
+Filler F26 line 90.
 
 MARK-END end of page.
